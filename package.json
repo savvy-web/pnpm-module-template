@@ -22,7 +22,7 @@
 		"build": "turbo run build:prod --log-order=grouped --log-prefix=none",
 		"build:prod": "effected package build",
 		"ci:build": "CI=\"true\" turbo run build:prod --log-order=grouped --output-logs=full --log-prefix=none",
-		"ci:test": "CI=\"true\" vitest run --passWithNoTests",
+		"ci:test": "CI=\"true\" vitest run --coverage --passWithNoTests",
 		"ci:version": "savvy changeset version && biome format --write .",
 		"lint": "biome check --max-diagnostics=none",
 		"lint:fix": "biome check --write --max-diagnostics=none",
@@ -38,9 +38,9 @@
 	},
 	"devDependencies": {
 		"@effected/plugin": "catalog:effected",
-		"@okfit/plugin": "^0.6.3",
-		"@savvy-web/silk": "^5.1.13",
-		"@vitest-agent/plugin": "^6.3.2"
+		"@okfit/plugin": "catalog:okfit",
+		"@savvy-web/silk": "catalog:silk",
+		"@vitest-agent/plugin": "catalog:vitest-agent"
 	},
 	"engines": {
 		"node": ">=24.11.0"
