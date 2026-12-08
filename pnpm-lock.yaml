@@ -15,8 +15,8 @@ importers:
         specifier: 0.57.7
         version: 0.57.7
       '@tsdoctor/pnpm-plugin-tsdoctor':
-        specifier: 0.2.9
-        version: 0.2.9
+        specifier: 0.2.10
+        version: 0.2.10
       '@vitest-agent/pnpm-plugin-vitest-agent':
         specifier: 1.0.4
         version: 1.0.4
@@ -124,8 +124,8 @@ packages:
   '@savvy-web/pnpm-plugin-silk@0.57.7':
     resolution: {integrity: sha512-c4HLpW/u0X3NCCdGuvUuoP5PqvgmMwoG5qaS4sLUo7VrG2h8FxTmUrUN3R/lcu36zAE+/W9xjWQw8qlvFiaTOQ==}
 
-  '@tsdoctor/pnpm-plugin-tsdoctor@0.2.9':
-    resolution: {integrity: sha512-MKB9WERAg+6tX3QuaqfJ/oilXmdnrW3NWMecFe5lsV2nEG45qtkIrurYkAVGj8EalFXOgkqexnez2BZunuEmYw==}
+  '@tsdoctor/pnpm-plugin-tsdoctor@0.2.10':
+    resolution: {integrity: sha512-L/M2moDrsbAgTmFr+9yuI3da8db4Cnw87V0VTOazyYXHri9hlTfvEpsjBS4x8ZDSej8xuRClDF9gCNCu1W9MMg==}
 
   '@vitest-agent/pnpm-plugin-vitest-agent@1.0.4':
     resolution: {integrity: sha512-X8QQFxsOCsTuwWfgVvxUAjmqs/e/KIIYQ5OOcz++2PhLacsX/OgH2NZgw37JQq3wAAQrAAiP7oV71pp8S77etw==}
@@ -191,7 +191,7 @@ snapshots:
 
   '@savvy-web/pnpm-plugin-silk@0.57.7': {}
 
-  '@tsdoctor/pnpm-plugin-tsdoctor@0.2.9': {}
+  '@tsdoctor/pnpm-plugin-tsdoctor@0.2.10': {}
 
   '@vitest-agent/pnpm-plugin-vitest-agent@1.0.4': {}
 
@@ -273,7 +273,7 @@ overrides:
   '@effected/*>@effect/vitest': 4.2.1
   '@effected/*>effect': 4.2.1
 
-pnpmfileChecksum: sha256-RB0R2b6aBzpFWpZr2Ht6eWM6MaWfpV9dphvlKy6XBoM=
+pnpmfileChecksum: sha256-Wzt5wFZp52MobJNpz5SQRTmhbWgh6noq4TGUCIYoe8c=
 
 importers:
 
