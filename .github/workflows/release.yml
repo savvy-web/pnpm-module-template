@@ -14,13 +14,13 @@ on:
         default: false
 
 concurrency:
-  group: release-${{ github.event.pull_request.number || github.sha }}
+  group: release-${{ github.event_name }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
 jobs:
   workflow:
     name: Workflow
-    uses: savvy-web/.github/.github/workflows/release.yml@dev
+    uses: savvy-web/.github/.github/workflows/release.yml@main
     permissions:
       contents: write
       pull-requests: write
